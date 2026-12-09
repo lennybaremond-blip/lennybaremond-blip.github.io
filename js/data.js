@@ -68,7 +68,7 @@ window.PROJETS = [
     titre: "Vlog Japon",
     sousTitre: "Mon voyage au Japon, filmé et monté de A à Z",
     categories: ["video"],
-    infos: ["Projet personnel", "Tourné en 2024, monté en 2024-2025", "Durée : [durée]"], // ← remplace [durée], ex. "12 min"
+    infos: ["Projet personnel", "Tourné en 2024, monté en 2024-2025"],
     cover: "images/projets/vlog-japon/cover.jpg",
     youtube: [
       { titre: "Vlog Japon", url: "https://youtu.be/R8v6A06opBA" }
